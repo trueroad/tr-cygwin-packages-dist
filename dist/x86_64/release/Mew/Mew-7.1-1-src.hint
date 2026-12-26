@@ -1,0 +1,8 @@
+category: Mail virtual
+build-depends: cygport 
+sdesc: "Mew is a mail reader for Emacs"
+ldesc: "Mew is a user interface for text messages, multimedia messages (MIME), news articles and security functionality including PGP, S/MIME, SSH, and TLS. Also, Mew can work with the recent search services."
+skip:
+
+homepage: https://www.mew.org/en/
+license: BSD-3-Clause
