@@ -1,0 +1,7 @@
+category: Debug
+requires: cygwin-debuginfo
+external-source: talloc
+sdesc: "Debug info for talloc"
+ldesc: "This package contains files necessary for debugging the
+talloc package with gdb."
+
