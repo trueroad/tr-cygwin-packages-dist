@@ -1,0 +1,5 @@
+category: Devel Libs virtual
+requires: libtalloc2
+sdesc: "A hierarchical memory model"
+ldesc: "talloc is a hierarchical, reference counted memory pool system with destructors. It is the core memory allocator used in Samba."
+

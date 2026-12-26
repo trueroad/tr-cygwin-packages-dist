@@ -1,0 +1,8 @@
+category: Devel Libs virtual
+build-depends: cygport 
+sdesc: "A hierarchical memory model"
+ldesc: "talloc is a hierarchical, reference counted memory pool system with destructors. It is the core memory allocator used in Samba."
+skip:
+
+homepage: https://talloc.samba.org
+license: LGPL-3.0-or-later
