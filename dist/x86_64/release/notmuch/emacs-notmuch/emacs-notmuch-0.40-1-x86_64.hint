@@ -1,0 +1,6 @@
+category: Mail Editors
+requires: bash
+sdesc: "Emacs interface for notmuch"
+ldesc: "Notmuch is a system for indexing, searching, reading, and tagging large collections of email messages in maildir or mh format."
+external-source: notmuch
+

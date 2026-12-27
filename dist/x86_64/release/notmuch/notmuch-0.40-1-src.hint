@@ -1,0 +1,8 @@
+category: Mail
+build-depends: cygport python312-alabaster python312-sphinxcontrib-applehelp python312-sphinxcontrib-devhelp python312-sphinxcontrib-htmlhelp python312-sphinxcontrib-jsmath python312-sphinxcontrib-qthelp python312-sphinxcontrib-serializinghtml
+sdesc: "Thread-based email index, search, and tagging (CLI)"
+ldesc: "Notmuch is a system for indexing, searching, reading, and tagging large collections of email messages in maildir or mh format."
+skip:
+
+homepage: https://notmuchmail.org
+license: GPL-3.0-or-later

@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libgcc1 libglib2.0_0 libgmime3.0_0 libstdc++6 libtalloc2 libxapian30
+sdesc: "Thread-based email index, search, and tagging (runtime library)"
+ldesc: "Notmuch is a system for indexing, searching, reading, and tagging large collections of email messages in maildir or mh format."
+external-source: notmuch
+

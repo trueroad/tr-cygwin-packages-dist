@@ -1,0 +1,5 @@
+category: Mail
+requires: cygwin libglib2.0_0 libgmime3.0_0 libnotmuch5 libtalloc2 zlib0
+sdesc: "Thread-based email index, search, and tagging (CLI)"
+ldesc: "Notmuch is a system for indexing, searching, reading, and tagging large collections of email messages in maildir or mh format."
+
