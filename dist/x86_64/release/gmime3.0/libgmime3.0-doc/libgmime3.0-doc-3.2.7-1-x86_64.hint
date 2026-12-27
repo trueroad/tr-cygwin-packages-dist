@@ -1,0 +1,8 @@
+category: Doc
+requires: 
+sdesc: "GObject MIME parser library"
+ldesc: "The GMime suite provides a core library and set of utilities which
+may be used for the creation and parsing of messages using the Multipurpose
+Internet Mail Extension (MIME)."
+external-source: gmime3.0
+
