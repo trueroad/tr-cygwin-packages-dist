@@ -1,0 +1,7 @@
+category: Debug
+requires: cygwin-debuginfo
+external-source: notmuch
+sdesc: "Debug info for notmuch"
+ldesc: "This package contains files necessary for debugging the
+notmuch package with gdb."
+

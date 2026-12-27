@@ -1,0 +1,6 @@
+category: Devel
+requires: libnotmuch5
+sdesc: "Thread-based email index, search, and tagging (development files)"
+ldesc: "Notmuch is a system for indexing, searching, reading, and tagging large collections of email messages in maildir or mh format."
+external-source: notmuch
+
