@@ -1,0 +1,10 @@
+category: Libs
+build-depends: cygport libgpgme-devel libidn2-devel gobject-instrospection libgirepository1.0-devel vala
+sdesc: "GObject MIME parser library"
+ldesc: "The GMime suite provides a core library and set of utilities which
+may be used for the creation and parsing of messages using the Multipurpose
+Internet Mail Extension (MIME)."
+skip:
+
+homepage: https://www.gnome.org/
+license: LGPL-2.1-or-later

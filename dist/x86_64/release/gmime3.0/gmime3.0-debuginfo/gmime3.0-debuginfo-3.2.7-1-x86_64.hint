@@ -1,0 +1,7 @@
+category: Debug
+requires: cygwin-debuginfo
+external-source: gmime3.0
+sdesc: "Debug info for gmime3.0"
+ldesc: "This package contains files necessary for debugging the
+gmime3.0 package with gdb."
+
